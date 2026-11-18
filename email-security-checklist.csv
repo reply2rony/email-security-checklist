@@ -1,0 +1,15 @@
+check_id,control,category,priority,status,owner,due_date,note
+E01,Enable multi-factor authentication on all mailboxes,Account hygiene,High,Done,Sample owner - IT lead,2026-10-15,Sample item - MFA on every mailbox
+E02,Publish an SPF record for the mail domain,Mail flow,High,Done,Sample owner - IT lead,2026-10-20,Sample item - SPF lists the approved senders
+E03,Enable DKIM signing on outbound mail,Mail flow,High,Done,Sample owner - IT lead,2026-10-22,Sample item - DKIM key rotated yearly
+E04,Publish a DMARC policy (p=quarantine),Mail flow,High,In progress,Sample owner - IT lead,2026-11-30,Sample item - move to p=reject after 30 days of reports
+E05,Turn on the spam and malware filter for all mailboxes,Anti-phishing,High,Done,Sample owner - IT lead,2026-10-18,Sample item - filter applies before delivery
+E06,Block executable attachments at the gateway,Anti-phishing,High,In progress,Sample owner - IT lead,2026-11-25,Sample item - block .exe .scr .bat and macro files
+E07,Run a phishing simulation for all staff,Awareness,Medium,Not started,Sample owner - IT lead,2026-12-10,Sample item - one simulation per quarter
+E08,Train new joiners on spotting phishing mail,Awareness,Medium,Done,Sample owner - IT lead,2026-11-05,Sample item - part of the induction checklist
+E09,Review mailbox forwarding and delegation rules,Account hygiene,Medium,In progress,Sample owner - IT lead,2026-11-28,Sample item - check for rules nobody remembers setting
+E10,Disable legacy mail protocols (POP3/IMAP basic auth),Account hygiene,High,Not started,Sample owner - IT lead,2026-12-05,Sample item - basic auth is a common break-in route
+E11,Set mailbox storage and retention limits,Account hygiene,Low,Done,Sample owner - IT lead,2026-10-28,Sample item - retention follows the office policy
+E12,Check the domain against public blocklists,Mail flow,Medium,Done,Sample owner - IT lead,2026-11-12,Sample item - check monthly
+E13,Require encrypted mail for finance and HR messages,Authentication,Medium,Not started,Sample owner - IT lead,2026-12-15,Sample item - sensitive mail only
+E14,Remove mailboxes of staff who left,Account hygiene,High,In progress,Sample owner - IT lead,2026-11-20,Sample item - disable within one working day of leaving
